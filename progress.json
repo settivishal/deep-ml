@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:18:29.572Z",
+  "generated_at": "2026-11-30T19:22:41.472Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -498,6 +498,19 @@
       "last_pushed_at": "2026-11-30T19:18:28.886Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:882": {
+      "kind": "problem",
+      "id": "882",
+      "title": "Add a Bias Vector to a Batch via Broadcasting",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/882",
+      "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
+      "first_solved_at": "2026-11-30T19:22:40.778Z",
+      "last_pushed_at": "2026-11-30T19:22:40.778Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
