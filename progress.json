@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:57:55.166Z",
+  "generated_at": "2026-11-30T15:58:43.935Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -368,6 +368,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-11-30T15:57:54.485Z",
       "last_pushed_at": "2026-11-30T15:57:54.485Z"
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-11-30T15:58:43.332Z",
+      "last_pushed_at": "2026-11-30T15:58:43.332Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
