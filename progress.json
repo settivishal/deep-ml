@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:20:45.112Z",
+  "generated_at": "2026-12-01T16:26:06.763Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -784,6 +784,19 @@
       "last_pushed_at": "2026-12-01T16:20:44.103Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:average-speed": {
+      "kind": "intuition",
+      "id": "average-speed",
+      "title": "Average speed",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-speed",
+      "path": "intuition/average-speed-average-speed",
+      "first_solved_at": "2026-12-01T16:26:04.452Z",
+      "last_pushed_at": "2026-12-01T16:26:04.452Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
