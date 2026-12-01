@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**54** solved · 38 problems · 5 labs · 11 math · 0 intuition
+**55** solved · 39 problems · 5 labs · 11 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Learning Curve Generator for Bias-Variance Diagnosis](https://www.deep-ml.com/problems/800) | medium | 2026-11-18 | [solution](problems/0800-learning-curve-generator-for-bias-variance-diagnosis) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-01 | [solution](problems/0313-numerical-gradient-checking) |
 | [Numerically Stable Softmax](https://www.deep-ml.com/problems/1227) | medium | 2026-11-30 | [solution](problems/1227-numerically-stable-softmax) |
+| [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-01 | [solution](problems/1219-one-training-step) |
 | [Permutation Feature Importance](https://www.deep-ml.com/problems/812) | medium | 2026-11-25 | [solution](problems/0812-permutation-feature-importance) |
 | [Polynomial Regression Fit](https://www.deep-ml.com/problems/801) | medium | 2026-11-18 | [solution](problems/0801-polynomial-regression-fit) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-11-30 | [solution](problems/1225-two-layer-mlp-forward-pass) |

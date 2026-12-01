@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:47:55.746Z",
+  "generated_at": "2026-12-01T15:50:16.232Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -680,6 +680,19 @@
       "last_pushed_at": "2026-12-01T15:47:53.705Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1219": {
+      "kind": "problem",
+      "id": "1219",
+      "title": "One Training Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1219",
+      "path": "problems/1219-one-training-step",
+      "first_solved_at": "2026-12-01T15:50:14.710Z",
+      "last_pushed_at": "2026-12-01T15:50:14.710Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
