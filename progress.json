@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:58:05.289Z",
+  "generated_at": "2026-12-01T16:02:12.440Z",
   "items": {
     "math:31": {
       "kind": "math",
@@ -719,6 +719,19 @@
       "last_pushed_at": "2026-12-01T15:58:04.095Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1237": {
+      "kind": "problem",
+      "id": "1237",
+      "title": "Batch a TensorDataset with DataLoader",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1237",
+      "path": "problems/1237-batch-a-tensordataset-with-dataloader",
+      "first_solved_at": "2026-12-01T16:02:10.331Z",
+      "last_pushed_at": "2026-12-01T16:02:10.331Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
