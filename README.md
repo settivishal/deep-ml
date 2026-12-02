@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 41 problems · 5 labs · 11 math · 9 intuition
+**67** solved · 41 problems · 5 labs · 11 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-01 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-01 | [solution](intuition/match-score-match-score) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-01 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-02 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 
